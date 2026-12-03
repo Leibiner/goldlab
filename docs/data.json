@@ -5,10 +5,6 @@
  "real_position": null,
  "history": [
   {
-   "date": "2025-07-24",
-   "close": 775.34
-  },
-  {
    "date": "2025-07-25",
    "close": 774.21
   },
@@ -1634,7 +1630,6 @@
     null,
     null,
     null,
-    null,
     50000.0,
     50000.0,
     50000.0,
@@ -1709,7 +1704,6 @@
     }
    ],
    "curve": [
-    null,
     null,
     null,
     null,
@@ -2381,7 +2375,6 @@
     null,
     null,
     null,
-    null,
     50000.0,
     50000.0,
     50000.0,
@@ -2463,7 +2456,6 @@
     }
    ],
    "curve": [
-    null,
     null,
     null,
     null,
@@ -2876,7 +2868,6 @@
     }
    ],
    "curve": [
-    null,
     null,
     null,
     null,
